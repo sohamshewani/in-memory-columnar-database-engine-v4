@@ -1,0 +1,9 @@
+#!/bin/bash
+
+# This script runs all unit and integration tests for the in-memory columnar database engine.
+
+# Run unit tests
+make test && echo "Unit tests passed"
+
+# Run integration tests
+./test/columnar_db_test && echo "Integration tests passed"

@@ -1,0 +1,13 @@
+#include <iostream>
+#include <include/columnar_db.h>
+
+int main() {
+    // Initialize and use the in-memory columnar database engine here
+    ColumnarDB db;
+    db.initialize();
+    db.insertData();
+    db.scanData();
+
+    std::cout << "Database operations completed successfully." << std::endl;
+    return 0;
+}
